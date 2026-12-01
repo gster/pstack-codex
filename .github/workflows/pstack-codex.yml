@@ -1,0 +1,20 @@
+name: Verify pstack for Codex
+on:
+  push:
+    branches: [codex]
+  pull_request:
+    branches: [codex]
+permissions:
+  contents: read
+jobs:
+  installed-plugin:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --global @openai/codex@0.170.0
+      - run: python3 scripts/test-pstack-codex.py

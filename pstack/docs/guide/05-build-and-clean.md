@@ -1,5 +1,7 @@
 # Build the change and clean the diff
 
+> This is the upstream Cursor guide. For installation, model setup and tool routing on this branch, use the [Codex plugin guide](../../README.md).
+
 The build playbooks share one discipline. Say what you observed, and let the playbook demand the evidence. This page shows what to put in the prompt for each common build task, then the cleanup habit that keeps diffs reviewable.
 
 ## Prompt each build playbook with what you know

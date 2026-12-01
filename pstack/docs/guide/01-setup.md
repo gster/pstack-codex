@@ -1,5 +1,7 @@
 # Set up pstack
 
+> This is the upstream Cursor guide. For installation, model setup and tool routing on this branch, use the [Codex plugin guide](../../README.md).
+
 In this page you install the plugin, pick which models pstack uses, and run your first task. Setup is one command plus a short conversation.
 
 ## Install the plugin

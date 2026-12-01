@@ -1,0 +1,15 @@
+{
+  "name": "pstack",
+  "version": "0.15.50",
+  "description": "Engineering workflows, review panels, TLA+ statecharts and Lean 4 proof diagrams for Codex.",
+  "author": { "name": "gster, derived from Lauren Tan's pstack" },
+  "homepage": "https://github.com/gster/pstack-codex",
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "pstack",
+    "shortDescription": "Engineering workflows for Codex",
+    "category": "Developer Tools",
+    "defaultPrompt": ["Use $pstack:poteto-mode to plan and verify this change.", "Use $pstack:interrogate to review the current diff."]
+  }
+}
